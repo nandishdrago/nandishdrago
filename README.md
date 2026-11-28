@@ -1,16 +1,32 @@
-## Hi there 👋
+### Hi there 👋, I'm Nandish
 
-<!--
-**nandishdrago/nandishdrago** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Software Engineer** and **Computer Science & Engineering (CSE) graduate** obsessed with software quality, smart automation, and AI-driven development. Whether I'm hunting down edge cases in mobile apps or vibe-coding new ideas with AI tools, I love building reliable software.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ What I Do & Test
+* **Test Automation & Manual QA:** End-to-end test case design, execution, and scalable automation scripts.
+* **Mobile App Testing:** Ensuring smooth, bug-free experiences across mobile devices.
+* **API & Performance Testing:** Load testing, stress testing, and API validation using **JMeter** and **Postman**.
+* **Accessibility Testing:** Accessibility Testing of android apps using Axe DevTools so apps are accessible for everyone
+* **Analytics Validation:** Testing and verifying data accuracy across analytical tools.
+
+---
+
+### 🤖 AI & Daily Workflow
+I actively integrate AI into my daily engineering and testing workflows to move faster and write cleaner code:
+* **AI Coding & Agents:** Devin (Desktop & Enterprise), GitHub Copilot
+* **Interests:** Exploring emerging AI tools, prompt-driven development, and *vibe coding* side projects.
+
+---
+
+### ⚡ Beyond the Terminal
+* 💻 **Tech Enthusiast:** Always keeping up with the latest tech trends and gadgets.
+* 🎌 **Otaku & Reader:** Big fan of anime, manga, and comic books.
+* 🎬 **Cinephile:** Always down for a great movie recommendation.
+
+---
+
+### 📫 Connect with Me
+* 💼 **LinkedIn:** [Add your link]
+* 📧 **Email:** [Add your email]
